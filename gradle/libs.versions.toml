@@ -1,7 +1,7 @@
 [versions]
 springBoot = "4.0.6"
 exceptions-core = "v4"
-lombok-version = "1.18.46"
+lombok-version = "1.18.48"
 
 [libraries]
 spring-boot-dependencies = { group = "org.springframework.boot", name = "spring-boot-dependencies", version.ref = "springBoot" }
